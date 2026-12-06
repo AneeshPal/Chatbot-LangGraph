@@ -9,7 +9,8 @@ import sqlite3
 
 load_dotenv()
 
-llm = ChatOpenAI()
+llm = ChatOpenAI( model="gpt-4o-mini", temperature=0.7)
+   
 
 class ChatState(TypedDict):
     messages: Annotated[list[BaseMessage], add_messages]
